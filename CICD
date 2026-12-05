@@ -1,0 +1,39 @@
+GitHub Actions workflow: Lint Code (.github/workflows/main.yml)
+Run #3: https://github.com/phamhongnhattan-boop/xrwvm-fullstack_developer_capstone/actions/runs/47523873072
+Trigger: push to main (commit 467327f)
+Status: completed - success
+
+Job: Lint Python Files - success
+  ✓ Set up job
+  ✓ Checkout Repository
+  ✓ Set up Python (3.12)
+  ✓ Install dependencies (pip install flake8)
+  ✓ Print working directory
+  ✓ Run Linter
+  ✓ Post Set up Python
+  ✓ Post Checkout Repository
+  ✓ Complete job
+
+Run Linter output:
+  Run pwd
+  # This command finds all Python files recursively and runs flake8 on them
+  find . -name "*.py" -exec flake8 {} +
+  echo "Linted all the python files successfully"
+  /home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone
+  Linted all the python files successfully
+
+Job: Lint JavaScript Files - success
+  ✓ Set up job
+  ✓ Checkout Repository
+  ✓ Install Node.js (18)
+  ✓ Install JSHint (npm install jshint --global)
+  ✓ Run Linter
+  ✓ Post Install Node.js
+  ✓ Post Checkout Repository
+  ✓ Complete job
+
+Run Linter output:
+  # This command finds all JavaScript files recursively and runs JSHint on them
+  find ./server/database -name "*.js" -exec jshint {} +
+  echo "Linted all the js files successfully"
+  Linted all the js files successfully
